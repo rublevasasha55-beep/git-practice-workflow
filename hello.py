@@ -1,1 +1,1 @@
-print("Hello, Git Practice User! Ваш первый функционал готов.") 
+print("Hello, Git Practice User! Ваш первый функционал готов.")
